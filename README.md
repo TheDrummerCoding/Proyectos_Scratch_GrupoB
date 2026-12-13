@@ -21,7 +21,7 @@ En los siguientes apartados encontrarás cada uno de los juegos con su informaci
 
 | Portada | Pantalla de juego | Game Over |
 | :---: | :---: | :---: |
-| ![Portada](imagenes_fabio/portada.png) | ![Juego](imagenes_fabio/juego.png) | ![Game Over](imagenes_fabio/gameover.png) |
+| ![Portada](imagenes_fabio/01_portada.png) | ![Juego](imagenes_fabio/02_juego.png) | ![Game Over](imagenes_fabio/03_gameover.png) |
 
 ### Descripción y objetivo
 
@@ -43,7 +43,7 @@ En los siguientes apartados encontrarás cada uno de los juegos con su informaci
 | **Mochila** | <img src="imagenes_fabio/mochila.png" width="55" alt="Mochila"> | Personaje controlado por el jugador para recoger los recursos académicos y esquivar los suspensos. |
 | **Crédito ECTS** | <img src="imagenes_fabio/credito.png" width="55" alt="Crédito ECTS"> | Objeto principal que cae de forma continua; suma **+1 ECTS** al recogerlo. |
 | **Café** | <img src="imagenes_fabio/cafe.png" width="55" alt="Café"> | Objeto de aparición poco frecuente y caída rápida; suma **+2 ECTS** al recogerlo. |
-| **Matrícula de Honor** | <img src="imagenes_fabio/matricula.png" width="55" alt="Matrícula de Honor"> | Bonus especial de aparición muy poco frecuente y caída muy rápida; suma **+5 ECTS** al recogerlo. |
+| **Matrícula de Honor** | <img src="imagenes_fabio/birrete.png" width="55" alt="Matrícula de Honor"> | Bonus especial de aparición muy poco frecuente y caída muy rápida; suma **+5 ECTS** al recogerlo. |
 | **Suspenso** | <img src="imagenes_fabio/suspenso.png" width="55" alt="Suspenso"> | Obstáculo que cae desde la parte superior; resta **1 convocatoria** al entrar en contacto con la mochila. |
 
 ### Posibles mejoras futuras

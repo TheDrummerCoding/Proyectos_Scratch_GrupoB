@@ -79,3 +79,34 @@ En los siguientes apartados encontrarás cada uno de los juegos con su informaci
 
 ### Posibles mejoras futuras
 * **Sistema de rapidez:** Introducir mayor rapidez a la caída de objetos a medida que pasa el tiempo y vas obteniendo más "ideas".
+
+## Juego 3: The Office - El becario en hora punta (Patricia Rueda)
+
+* **Autor:** Patricia Rueda
+* **Enlace al proyecto:** [The Office - El becario en hora punta](https://scratch.mit.edu/projects/1450174704)
+
+### Descripción y objetivo
+
+**the Office - El becario en hora punta** Juego inspirado en la serie The Office. El jugador controla a Ryan, el becario de la oficina, con el objetivo de cruzar los pasillos hasta alcanzar la cafetera sin ser descubierto ni cruzarse con sus compañeros de trabajo. El juego funciona mediante una vista aérea de la oficina en la que hay que avanzar con cuidado, observando el entorno y deteniéndose a tiempo cuando alguien empieza a sospechar, hasta conseguir llegar a la meta o reiniciar la partida si te pillan.
+
+### Controles y reglas básicas
+
+* **Iniciar / Reiniciar partida:** Haz clic con el ratón sobre el botón **¡Vamos allá!** en la pantalla de inicio.
+* **Mover el personaje:** Usa las flechas de dirección (arriba, abajo, izquierda y derecha) para mover a Ryan por los pasillos. Usa la barra espaciadora si necesitas que Ryan se agache.
+* **Reglas:**
+Para ganar debes llegar hasta la cafetera; pierdes automáticamente si tocas a Michael mientras recorre el pasillo o si te mueves más de dos segundos seguidos cuando Dwight empieza a girarse hacia ti.
+### Elementos del juego
+
+| Nombre | Función |
+| :--- | :--- |
+| **Ryan (becario)** | Personaje controlado por el jugador que debe llegar a la cafetera. |
+| **Escenario** | Plano cenital de la oficina con paredes y mesas que bloquean el paso y obligan a buscar la ruta. |
+| **Michael** | Jefe móvil que patrulla un recorrido fijo por la oficina y provoca la derrota al contacto. |
+| **Dwight** | Vigilante que gira progresivamente la cabeza y lanza avisos si detecta movimiento continuo durante más de un segundo y medio |
+| **Cafetera y flecha** | La meta del nivel señalizada par guiar al jugador. |
+
+
+### Posibles mejoras futuras
+* **Impedimentos:** Añadir más impedimentos y obstáculos en la oficina, como nuevos compañeros con distintas rutas de patrulla, sillas o cajas que bloqueen pasillos, o zonas con suelo resbaladizo.
+* **Niveles:** Incorporar varios niveles progresivos con distinta distribución de mesas y mayor velocidad de reacción en los enemigos.
+* **Cronómetro:** Incluir un cronómetro de récord personal y un sistema de puntuación según lo rápido que se llegue a la cafetera.

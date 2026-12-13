@@ -49,3 +49,33 @@ En los siguientes apartados encontrarás cada uno de los juegos con su informaci
 ### Posibles mejoras futuras
 * **Sistema de niveles por cursos académicos:** Incorporar diferentes fondos que indiquen el nivel y curso del grado (a razón de 60 créditos por curso). Al alcanzar los 60 ECTS se cambiaría al fondo de 2.º curso (Nivel 2), aumentando la dificultad con mayor velocidad de caída y una mayor cantidad o frecuencia de suspensos.
 * **Marcador de récord histórico:** Añadir una clasificación mediante variables en la nube (*Cloud Variables*) para registrar la máxima puntuación alcanzada y competir por el mejor expediente.
+
+## Juego 2: LA ENTREGA ES MAÑANA! (Sandra Vaquerizo)
+
+* **Autor:** Sandra Vaquerizo
+* **Enlace al proyecto:** [LA ENTREGA ES MAÑANA!]([https://scratch.mit.edu/projects/1447524186](https://scratch.mit.edu/projects/1450884257))
+
+### Descripción y objetivo
+
+**LA ENTREGA ES MAÑANA** Juego arcade de reflejos inspirado en el clásico minijuego de atrapar comida de *Pou*, ambientado en el proceso creativo de tener ideas. El jugador controla un personaje en la parte inferior de la pantalla que debe moverse de lado a lado para atrapar los elementos positivos que caen desde arriba y esquivar los negativos.
+
+### Controles y reglas básicas
+
+* **Iniciar / Reiniciar partida:** Haz clic con el ratón sobre el botón **PLAY** en la pantalla de inicio.
+* **Mover el personaje:** Usa el ratón para desplazarte horizontalmente por la parte inferior de la pantalla.
+* **Reglas:**
+  * Empiezas cada partida con **3 vidas** y **0 ideas**.
+  * Recoger las buenas ideas (bombilla) suma puntos en el marcador.
+  * Tocar un una mala idea resta **1 vida**; al llegar a **0 vidas**, termina la partida.
+
+### Elementos del juego
+
+| Nombre | Función |
+| :--- | :--- |
+| **Personaje pelo azul** | Personaje controlado por el jugador para recoger las buenas ideas y esquivar las malas. |
+| **Bombilla/Buenas ideas** | Objeto principal que cae de forma continua; suma **+1 puntos** al recogerlo. |
+| **Papel y Garabato/Malas ideas** | Objetos principales que cae de forma continua; resta **-1 vida** al recogerlo. |
+
+
+### Posibles mejoras futuras
+* **Sistema de rapidez:** Introducir mayor rapidez a la caída de objetos a medida que pasa el tiempo y vas obteniendo más "ideas".

@@ -53,7 +53,7 @@ En los siguientes apartados encontrarás cada uno de los juegos con su informaci
 ## Juego 2: LA ENTREGA ES MAÑANA! (Sandra Vaquerizo)
 
 * **Autor:** Sandra Vaquerizo
-* **Enlace al proyecto:** [LA ENTREGA ES MAÑANA!]([https://scratch.mit.edu/projects/1447524186](https://scratch.mit.edu/projects/1450884257))
+* **Enlace al proyecto:** [LA ENTREGA ES MAÑANA!](https://scratch.mit.edu/projects/1450884257)
 
 ### Descripción y objetivo
 
